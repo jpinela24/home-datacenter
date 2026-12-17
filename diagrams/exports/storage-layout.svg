@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 450" width="820" height="450" role="img" aria-labelledby="title desc"><title id="title">Storage layout</title><desc id="desc">Observed storage classes; device-to-mount and workload mappings pending. Lines show observed storage association; redundancy, data ownership and backup coverage not verified.</desc><rect width="820" height="450" fill="#FFFFFF"/>
+<text x="36" y="36.2" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="start" fill="#2563EB">HOME-DATACENTER</text>
+<text x="36" y="75.1" font-family="Arial,sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#0F172A">Storage layout</text>
+<text x="36" y="106.9" font-family="Arial,sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#334155">Observed storage classes; device-to-mount and workload mappings pending.</text>
+<path d="M410.0 206 V240.5 H152.0 V275" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M410.0 206 V240.5 H410.0 V275" fill="none" stroke="#64748B" stroke-width="2"/>
+<path d="M410.0 206 V240.5 H668.0 V275" fill="none" stroke="#64748B" stroke-width="2"/>
+<rect x="260" y="146" width="300" height="60" rx="10" fill="#E4F5EF" stroke="#13806C" stroke-width="1.5"/>
+<text x="410.0" y="172.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F172A">Lenovo host</text>
+<text x="410.0" y="190.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">Mounted filesystems and devices</text>
+<rect x="36" y="275" width="232" height="84" rx="10" fill="#E4F5EF" stroke="#13806C" stroke-width="1.5"/>
+<text x="152.0" y="304.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F172A">System storage</text>
+<text x="152.0" y="322.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">238.5 GiB NVMe / LVM</text>
+<text x="152.0" y="340.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">Root: 98 GiB filesystem</text>
+<rect x="294" y="275" width="232" height="84" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/>
+<text x="410.0" y="304.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F172A">Additional local disks</text>
+<text x="410.0" y="322.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">Two HDDs and one SSD</text>
+<text x="410.0" y="340.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">Mappings pending</text>
+<rect x="552" y="275" width="232" height="84" rx="10" fill="#E8F1FF" stroke="#2563EB" stroke-width="1.5"/>
+<text x="668.0" y="304.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#0F172A">Network share</text>
+<text x="668.0" y="322.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">CIFS mount • 1.9 TiB</text>
+<text x="668.0" y="340.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#0F172A">Capacity tracking priority</text>
+<path d="M36 394 H784" stroke="#CBD5E1"/>
+<text x="36" y="416.2" font-family="Arial,sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#334155">Lines show observed storage association; redundancy, data ownership and backup coverage not verified.</text>
+<text x="36" y="436.85" font-family="Arial,sans-serif" font-size="11" font-weight="400" text-anchor="start" fill="#64748B">Baseline: 2026-12-16</text>
+</svg>

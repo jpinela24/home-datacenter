@@ -1,0 +1,46 @@
+<mxfile host="Electron">
+  <diagram name="Storage layout" id="storage-layout">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="820" pageHeight="450" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="brand" parent="1" value="HOME-DATACENTER" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#2563EB;fontStyle=1;">
+          <mxGeometry as="geometry" x="36" y="22" width="748" height="20" />
+        </mxCell>
+        <mxCell id="heading" parent="1" value="Storage layout" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#0F172A;fontStyle=1;">
+          <mxGeometry as="geometry" x="36" y="49" width="748" height="34" />
+        </mxCell>
+        <mxCell id="sub" parent="1" value="Observed storage classes; device-to-mount and workload mappings pending." vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#334155;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="90" width="748" height="24" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="host" target="system" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="host" target="local" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="host" target="remote" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="host" parent="1" value="Lenovo host&#10;Mounted filesystems and devices" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E4F5EF;strokeColor=#13806C;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="260" y="146" width="300" height="60" />
+        </mxCell>
+        <mxCell id="system" parent="1" value="System storage&#10;238.5 GiB NVMe / LVM&#10;Root: 98 GiB filesystem" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E4F5EF;strokeColor=#13806C;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="36" y="275" width="232" height="84" />
+        </mxCell>
+        <mxCell id="local" parent="1" value="Additional local disks&#10;Two HDDs and one SSD&#10;Mappings pending" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="294" y="275" width="232" height="84" />
+        </mxCell>
+        <mxCell id="remote" parent="1" value="Network share&#10;CIFS mount • 1.9 TiB&#10;Capacity tracking priority" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E8F1FF;strokeColor=#2563EB;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="552" y="275" width="232" height="84" />
+        </mxCell>
+        <mxCell id="footer" parent="1" value="Lines show observed storage association; redundancy, data ownership and backup coverage not verified." vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#334155;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="402" width="748" height="20" />
+        </mxCell>
+        <mxCell id="date" parent="1" value="Baseline: 2026-12-16" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#64748B;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="424" width="748" height="18" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

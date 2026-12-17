@@ -2,42 +2,49 @@
 
 ## Purpose
 
-This document describes the architecture of Home-Datacenter.
+This document describes the current architecture using focused views rather than a single overloaded diagram.
 
-Rather than presenting a single large diagram, the infrastructure is documented using multiple focused diagrams. Each diagram explains one aspect of the environment, making the system easier to understand, maintain, and expand over time.
+**Baseline:** December 16, 2026. Sources: owner-confirmed hardware changes, prior repository topology and a non-privileged read-only SSH audit of the Lenovo. Observations are point-in-time; unverified details are identified explicitly.
 
----
+## Physical infrastructure overview
 
-## Architecture Diagrams
+![Physical infrastructure overview](../diagrams/exports/physical-infrastructure.svg)
 
-The following diagrams will be created:
+The Lenovo ThinkCentre is now the primary host for both infrastructure services and application workloads. The Raspberry Pi 4 was retired, and the owner confirmed that its services migrated to the Lenovo. The DD-WRT router and Gigabit switch remain in service according to the owner. The upstream modem and links follow the previous documented topology; physical cabling has not been independently inspected.
 
-- Physical Infrastructure
-- Network Topology
-- Service Architecture
-- Storage Layout
-- Security Model
-- Remote Access
+## Logical service architecture
 
+![Logical service architecture](../diagrams/exports/service-architecture.svg)
 
-Physical Infrastructure Overview
+The audit observed Docker, Tailscale, local DNS resolution and application workload categories. Logical associations in this diagram do not assert a verified traffic path, particular container dependency or access policy.
 
-The Home-Datacenter is built around two primary computing devices that separate infrastructure services from application workloads.
+See [services](04-SERVICES.md), [networking](03-NETWORK.md) and [security](05-SECURITY.md).
 
-Raspberry Pi 4
+## Storage
 
-Role: Infrastructure Node
+![Storage layout](../diagrams/exports/storage-layout.svg)
 
-The Raspberry Pi hosts lightweight infrastructure services that support the overall environment. Keeping these services separate helps reduce resource usage on the primary application server.
+The host uses a local system disk, additional local devices and a mounted network share. Detailed volume-to-application and device-to-mount mappings remain pending verification. See [storage](06-STORAGE.md).
 
-Lenovo ThinkCentre
+## Architectural decision: consolidate compute
 
-Role: Application Server
+| Aspect | Description |
+|---|---|
+| Previous design | Raspberry Pi for infrastructure services; Lenovo for applications |
+| Current design | Single Lenovo host for both workload classes |
+| Potential benefit | Less hardware and fewer hosts to maintain |
+| Trade-off | A Lenovo outage can affect both infrastructure and application workloads |
+| Mitigation to validate | Recoverable backups, restore procedures, maintenance plan and alerts |
+| Decision rationale | Migration is owner-confirmed; original reasons and migration date were not supplied |
 
-The Lenovo ThinkCentre is the primary Docker host, running self-hosted applications and services used daily.
+## Diagram register
 
-Network Infrastructure
+| View | Status |
+|---|---|
+| Physical infrastructure | Updated baseline |
+| Service architecture | Baseline categories; dependencies pending |
+| Storage layout | Baseline inventory; mappings pending |
+| Network topology | Detailed addressing and traffic paths pending |
+| Security model / remote access | Effective policy and reachability pending |
 
-The environment is connected through a DD-WRT-powered router and a dedicated Gigabit switch, providing reliable internal connectivity between all devices.
-
-The physical layout is documented in the Physical Infrastructure Overview diagram.
+Editable Draw.io sources are stored in [diagrams/drawio](../diagrams/drawio/).

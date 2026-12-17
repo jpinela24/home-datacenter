@@ -1,67 +1,38 @@
-Home-Datacenter Design Standards
+# Home-Datacenter Design Standards
 
-Purpose
+## Purpose
 
-This document defines the visual standards used throughout the Home-Datacenter project.
+This document defines the visual standards used throughout Home-Datacenter.
 
-The goal is to ensure every diagram is consistent, easy to read, and professionally presented.
+## General rules
 
-⸻
+- One diagram should answer one question.
+- Keep diagrams simple and uncluttered.
+- Use consistent spacing and alignment; prefer clarity over decoration.
+- Include the project name, diagram name and baseline date.
+- Distinguish observed topology, owner-confirmed information and unverified relationships.
 
-General Rules
+## Shapes
 
-* One diagram should answer one question.
-* Keep diagrams simple and uncluttered.
-* Use consistent spacing and alignment.
-* Prefer clarity over decoration.
+| Component | Shape |
+|---|---|
+| Internet / external service | Cloud |
+| Router / switch / server | Rounded rectangle |
+| Logical workload group | Rounded rectangle |
 
-⸻
+## Connectors and color
 
-Shapes
+- Use straight or orthogonal connectors; avoid crossing lines.
+- Solid lines represent documented connections or observed association, not necessarily live reachability.
+- Dashed lines represent relationships requiring verification.
+- Use restrained slate for external components, blue for network devices and teal for hosts and workload groups. Include text labels so color is not the only signal.
+- Use a high-contrast, consistent font and a light diagram canvas for predictable GitHub rendering.
 
-Component	Shape
-Internet	Cloud
-Router	Rounded Rectangle
-Switch	Rounded Rectangle
-Servers	Rounded Rectangle
-External Services	Cloud
+## Naming and storage
 
-⸻
-
-Connectors
-
-* Straight or orthogonal connectors only.
-* Avoid crossing lines whenever possible.
-
-⸻
-
-Titles
-
-Every diagram should include:
-
-* Project Name
-* Diagram Name
-
-Example:
-
-Home-Datacenter
-
-Physical Infrastructure Overview
-
-⸻
-
-Naming
-
-Draw.io source files:
-
-physical-infrastructure.drawio
-
-Exported diagrams:
-
-physical-infrastructure.svg
-
-⸻
-
-Future Standards
+- Editable source: `diagrams/drawio/<diagram-name>.drawio`.
+- Published image: `diagrams/exports/<diagram-name>.svg`.
+- Use lowercase kebab-case filenames and keep source and export in sync.
+- Do not embed private addresses, credentials, device identifiers or internal paths.
 
 These standards will evolve as the project grows.
