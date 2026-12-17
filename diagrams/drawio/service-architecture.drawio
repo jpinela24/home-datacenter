@@ -1,0 +1,58 @@
+<mxfile host="Electron">
+  <diagram name="Logical service architecture" id="service-architecture">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="820" pageHeight="500" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="brand" parent="1" value="HOME-DATACENTER" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#2563EB;fontStyle=1;">
+          <mxGeometry as="geometry" x="36" y="22" width="748" height="20" />
+        </mxCell>
+        <mxCell id="heading" parent="1" value="Logical service architecture" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=26;fontColor=#0F172A;fontStyle=1;">
+          <mxGeometry as="geometry" x="36" y="49" width="748" height="34" />
+        </mxCell>
+        <mxCell id="sub" parent="1" value="Workload categories observed on the Lenovo; not a request-flow diagram." vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=14;fontColor=#334155;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="90" width="748" height="24" />
+        </mxCell>
+        <mxCell id="e0" parent="1" edge="1" source="host" target="runtime" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" parent="1" edge="1" source="runtime" target="access" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" parent="1" edge="1" source="runtime" target="data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" parent="1" edge="1" source="runtime" target="apps" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" parent="1" edge="1" source="runtime" target="ops" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=0;endArrow=none;strokeColor=#64748B;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="host" parent="1" value="Lenovo • Ubuntu Linux&#10;Single infrastructure &amp; application host" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E4F5EF;strokeColor=#13806C;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="255" y="142" width="310" height="62" />
+        </mxCell>
+        <mxCell id="runtime" parent="1" value="Docker / containerd&#10;29 running containers" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E4F5EF;strokeColor=#13806C;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="270" y="230" width="280" height="58" />
+        </mxCell>
+        <mxCell id="access" parent="1" value="Access&#10;Reverse proxy" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E8F1FF;strokeColor=#2563EB;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="36" y="325" width="174" height="82" />
+        </mxCell>
+        <mxCell id="data" parent="1" value="Data services&#10;PostgreSQL / Redis" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="227" y="325" width="174" height="82" />
+        </mxCell>
+        <mxCell id="apps" parent="1" value="Applications&#10;Media / documents&#10;Automation / file sharing" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#E4F5EF;strokeColor=#13806C;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="418" y="325" width="174" height="82" />
+        </mxCell>
+        <mxCell id="ops" parent="1" value="Operations&#10;Monitoring&#10;Watchtower / Autoheal" vertex="1" style="rounded=1;arcSize=14;whiteSpace=wrap;html=0;fillColor=#F1F5F9;strokeColor=#64748B;strokeWidth=1.5;fontFamily=Arial;fontSize=15;fontColor=#0F172A;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="609" y="325" width="174" height="82" />
+        </mxCell>
+        <mxCell id="footer" parent="1" value="Lines show grouping only. Exact service names, dependencies and traffic paths remain unverified." vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=12;fontColor=#334155;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="452" width="748" height="20" />
+        </mxCell>
+        <mxCell id="date" parent="1" value="Baseline: 2026-12-16" vertex="1" style="text;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;fontColor=#64748B;fontStyle=0;">
+          <mxGeometry as="geometry" x="36" y="474" width="748" height="18" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
